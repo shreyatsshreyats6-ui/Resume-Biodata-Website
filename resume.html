@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Shreya TS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="brand">Shreya TS</span>
+    <button id="menu-btn" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="resume.html" class="active">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Resume</h1>
+    <button class="btn" id="print-btn">Print or save as PDF</button>
+
+    <h2 class="toggle">Objective</h2>
+    <div><p>To gain practical experience as a software developer and improve my programming skills.</p></div>
+
+    <h2 class="toggle">Education</h2>
+    <div><table>
+      <tr><th>Course</th><th>Institution</th><th>Year</th><th>Score</th></tr>
+      <tr><td>B.E. (CSE)</td><td>PESITM, Shivamogga</td><td>[2024]</td><td>[8.5]</td></tr>
+      <tr><td>[Diploma / PUC]</td><td>[Don Bosco PU college]</td><td>[2022]</td><td>[91]</td></tr>
+      <tr><td>SSLC</td><td>[St.Joseph Convent]</td><td>[2020]</td><td>[97]</td></tr>
+    </table></div>
+
+    <h2 class="toggle">Skills</h2>
+    <div><ul>
+      <li>HTML, CSS, JavaScript, jQuery</li>
+      <li>Python (Flask), SQLite</li>
+      <li>Database management systems, algorithms</li>
+    </ul></div>
+
+    <h2 class="toggle">Projects</h2>
+    <div><p><strong>Student Skill Gap and Career Path Analyzer:</strong> a team mini project, a web app built with Flask and SQLite.</p></div>
+  </main>
+  <footer>&copy; <span id="year"></span> Shreya TS</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

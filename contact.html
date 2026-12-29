@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shreya TS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="brand">Shreya TS</span>
+    <button id="menu-btn" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact me</h1>
+    <p>Email: <a href="mailto:yourname@example.com">yourname@example.com</a></p>
+    <form id="contact-form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" type="text">
+      <label for="email">Email</label>
+      <input id="email" type="email">
+      <label for="message">Message</label>
+      <textarea id="message" rows="5"></textarea>
+      <button class="btn" type="submit">Open in email app</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+  <footer>&copy; <span id="year"></span> Shreya TS</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
